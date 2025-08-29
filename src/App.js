@@ -1,25 +1,42 @@
-import logo from './logo.svg';
-import './App.css';
+import Home from "./pages/Home";
+import Carddetails from "./pages/Carddetails";
+import { useState } from "react";
+import Navbar from "./components/Navbar";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+
 
 function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+
+
+  // Theme function 
+
+  const [theme, settheme] = useState(true)
+  
+  function setTheme(){
+    document.body.classList.toggle('theme-1')
+    settheme((icon)=>{
+      if(icon === true){
+          return false
+      }else{
+          return true
+      }
+    });
+  }
+
+  return(
+    <div className='app'>
+      <Navbar changeTheme={setTheme} origTheme={theme}/>
+      <main>
+        <BrowserRouter>
+          <Routes>
+            <Route path="/" element={<Home theme={theme}/>}/>
+            <Route path="/country/:code" element={<Carddetails theme={theme}/>}/>
+          </Routes>
+        </BrowserRouter>
+      </main>
+      
     </div>
   );
 }
 
-export default App;
+export default App
