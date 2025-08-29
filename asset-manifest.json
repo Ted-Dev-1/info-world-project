@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/info-world-project/static/css/main.2b4c9725.css",
+    "main.js": "/info-world-project/static/js/main.ad0a3bbf.js",
+    "static/media/flag.png": "/info-world-project/static/media/flag.72cc8e8d39befad62f17.png",
+    "static/media/dmoon.png": "/info-world-project/static/media/dmoon.e5585e508bad58301c6c.png",
+    "index.html": "/info-world-project/index.html",
+    "main.2b4c9725.css.map": "/info-world-project/static/css/main.2b4c9725.css.map",
+    "main.ad0a3bbf.js.map": "/info-world-project/static/js/main.ad0a3bbf.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2b4c9725.css",
+    "static/js/main.ad0a3bbf.js"
+  ]
+}
